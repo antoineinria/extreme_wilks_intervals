@@ -1,0 +1,26 @@
+{
+    "id": "15561AFB",
+    "path": "~/Documents/comp_wilks/functions_ci_wilks.R",
+    "project_path": "functions_ci_wilks.R",
+    "type": "r_source",
+    "hash": "1300113857",
+    "contents": "",
+    "dirty": false,
+    "created": 1796984832708.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "491,18",
+        "scrollLine": "0"
+    },
+    "folds": "13|34|17|0|\n20|52|96|0|\n103|52|168|0|\n172|64|240|0|\n245|56|254|0|\n257|53|272|0|\n276|66|296|0|\n299|63|314|0|\n317|61|337|0|\n340|67|359|0|\n364|43|372|0|\n377|26|394|0|\n397|57|415|0|\n418|65|439|0|\n442|71|463|0|\n466|69|476|0|\n479|75|484|0|\n491|64|516|0|\n",
+    "lastKnownWriteTime": 1797257204,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1797257207845,
+    "read_only": false,
+    "read_only_alternatives": []
+}

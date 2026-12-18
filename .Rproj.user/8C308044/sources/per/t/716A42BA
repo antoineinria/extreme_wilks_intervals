@@ -1,0 +1,26 @@
+{
+    "id": "716A42BA",
+    "path": "~/Documents/comp_wilks/real_data/winds.R",
+    "project_path": "real_data/winds.R",
+    "type": "r_source",
+    "hash": "3062781624",
+    "contents": "",
+    "dirty": false,
+    "created": 1797257729018.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "174,19",
+        "scrollLine": "168"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1797584118,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1797584118660,
+    "read_only": false,
+    "read_only_alternatives": []
+}

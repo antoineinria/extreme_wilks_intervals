@@ -1,0 +1,26 @@
+{
+    "id": "2A6890E0",
+    "path": "~/Documents/comp_wilks/real_data/winds_noises.R",
+    "project_path": "real_data/winds_noises.R",
+    "type": "r_source",
+    "hash": "3976446096",
+    "contents": "",
+    "dirty": false,
+    "created": 1796997042030.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "59,0",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1797256853,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1797256853715,
+    "read_only": false,
+    "read_only_alternatives": []
+}
